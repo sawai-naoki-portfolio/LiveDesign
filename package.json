@@ -2,7 +2,7 @@
   "dependencies": {
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
-    "tiktok-live-connector": "^2.1.1-beta1",
+    "tiktok-live-connector": "2.4.0",
     "ws": "^8.18.3"
   },
   "name": "livedesign",
@@ -16,7 +16,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "module",
   "engines": {
     "node": ">=22.13"
